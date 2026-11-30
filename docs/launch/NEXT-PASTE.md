@@ -1,6 +1,6 @@
 # NEXT PASTE: one Chrome run for every approved Gumroad listing that isn't live yet
 
-**Rebuilt by the Launch desk every morning. This copy: Sun Nov 29 2026, 6:13 am ET (unchanged since Nov 19: no new approval in your words, no HANDOFF pasted back, no title found live by WebSearch; Holiday Money Plan still out on QA HOLD; Day 39 waiting).** This is the only Launch item in your to-do. It replaces the Oct 21, Oct 22 and Oct 23 packs and the `chrome-2026-10-23-gumroad-catchup-3-jobs.txt` file (now 2 jobs, same gated text). Paste only this copy: the Oct 23 file still contains the held Holiday Money Plan job.
+**Rebuilt by the Launch desk every morning. This copy: Mon Nov 30 2026, 6:13 am ET (unchanged since Nov 19: no new approval in your words, no HANDOFF pasted back, no title found live by WebSearch; Holiday Money Plan still out on QA HOLD; Day 40 waiting). The launch prices in the table end TODAY: paste today, or wait for the Launch desk to change both jobs to regular prices (Calm Tablet US$16, Bundle US$24, Money Steps US$17) before you paste from Tue Dec 1.** This is the only Launch item in your to-do. It replaces the Oct 21, Oct 22 and Oct 23 packs and the `chrome-2026-10-23-gumroad-catchup-3-jobs.txt` file (now 2 jobs, same gated text). Paste only this copy: the Oct 23 file still contains the held Holiday Money Plan job.
 
 **~10 min, mostly file picks. 2 jobs, 3 Gumroad products, oldest approval first:**
 
