@@ -1,17 +1,17 @@
 # NEXT PASTE: one Chrome run for every approved Gumroad listing that isn't live yet
 
-**Rebuilt by the Launch desk every morning. This copy: Mon Nov 30 2026, 6:13 am ET (unchanged since Nov 19: no new approval in your words, no HANDOFF pasted back, no title found live by WebSearch; Holiday Money Plan still out on QA HOLD; Day 40 waiting). The launch prices in the table end TODAY: paste today, or wait for the Launch desk to change both jobs to regular prices (Calm Tablet US$16, Bundle US$24, Money Steps US$17) before you paste from Tue Dec 1.** This is the only Launch item in your to-do. It replaces the Oct 21, Oct 22 and Oct 23 packs and the `chrome-2026-10-23-gumroad-catchup-3-jobs.txt` file (now 2 jobs, same gated text). Paste only this copy: the Oct 23 file still contains the held Holiday Money Plan job.
+**Rebuilt by the Launch desk every morning. This copy: Tue Dec 1 2026, 6:13 am ET (REGULAR PRICES from today: the launch prices ended Mon Nov 30. Still no new approval in your words, no HANDOFF pasted back, no title found live by WebSearch; Holiday Money Plan still out on QA HOLD; Day 41 waiting).** Paste only this copy: any copy dated Nov 30 or earlier carries the expired launch prices. This is the only Launch item in your to-do. It replaces the Oct 21, Oct 22 and Oct 23 packs and the `chrome-2026-10-23-gumroad-catchup-3-jobs.txt` file (the Oct 23 file still contains the held Holiday Money Plan job).
 
-**~10 min, mostly file picks. 2 jobs, 3 Gumroad products, oldest approval first:**
+**~12 min, mostly file picks. 2 jobs, 3 new Gumroad products plus a price raise on the live Printable, oldest approval first:**
 
-| # | Product | Price (launch, to Mon Nov 30) | Approved (your words) | Planned URL |
+| # | Product | Price (regular, from Tue Dec 1) | Approved (your words) | Planned URL |
 |---|---|---|---|---|
-| 1 | 2027 Calm Planner + Reset Kit (Tablet) + check the 2 Etsy launch sales | US$12 → US$16 | RQ-1, Fri Oct 16 8:56 am: "approve DP-CALM-P, DP-USF, DP-CALM-T, DP-RIV"; sale values Oct 18 | /l/calm-planner-2027-tablet |
-| 2 | Money Planner Bundle + Money Steps Planner | US$19 → US$24 · US$14 → US$17 | RQ-35, Fri Oct 16 9:48 am: "Money Planner Bundle: APPROVED, planner alone too" | /l/money-planner-bundle · /l/money-steps-planner |
+| 1 | 2027 Calm Planner + Reset Kit (Tablet) + raise the live Printable US$12 → US$16 + confirm the 2 Etsy launch sales ended | US$16 | RQ-1, Fri Oct 16 8:56 am: "approve DP-CALM-P, DP-USF, DP-CALM-T, DP-RIV"; sale values Oct 18 | /l/calm-planner-2027-tablet |
+| 2 | Money Planner Bundle + Money Steps Planner | US$24 · US$17 | RQ-35, Fri Oct 16 9:48 am: "Money Planner Bundle: APPROVED, planner alone too" | /l/money-planner-bundle · /l/money-steps-planner |
 
 **Not in this paste (no approval in your words yet, launch rule E1):** Debt-Free Date Planner ("approve DEBT-FREE", RQ-46, pack claude/launch/2026-10-19-debt-free-gumroad.md in the project), Paycheck Plan US ("approve PP-US", RQ-53), BA + API Spec Kit ("approve BA-KIT", RQ-55, docs/launch/2026-10-24-ba-api-spec-kit-gumroad.md). Say the word and tomorrow's rebuild adds them (max 4 jobs per paste).
 
-**Live check this morning (Thu Nov 19): UNVERIFIED since Wed Oct 28.** The WebSearch fallback (site:steadfold.gumroad.com + product titles) returns only other sellers' stores, so it proves nothing either way. Last real evidence (Wed Oct 28, WebFetch): control page /l/calm-planner-2027-printable loads at US$12; all planned URLs in this paste returned a client error (NOT live). If you listed any of them since, the duplicate guards skip it. Etsy: listings/live.json shows 15 live, 0 drafts (unchanged since Oct 18); listings/stats.json still not shipped. **Holiday Money Plan is OUT of this paste (Nov 18):** the Nov 11 QA lab put it on HOLD (S2: a payday that falls on Dec 25 counts as "before gift day", so Friday-biweekly buyers get gift room on Christmas Day; fix is with the Product factory, hmp_build.py:470). It comes back here the morning QA clears it. The Etsy listing FF-HMP is already live with the same defect; that is flagged to the Chief of staff.
+**Live check this morning (Tue Dec 1): UNVERIFIED since Wed Oct 28.** The WebSearch fallback (site:steadfold.gumroad.com + product titles) returns only other sellers' stores, so it proves nothing either way. Last real evidence (Wed Oct 28, WebFetch): control page /l/calm-planner-2027-printable loads at US$12; all planned URLs in this paste returned a client error (NOT live). If you listed any of them since, the duplicate guards skip it. Etsy: listings/live.json shows 15 live, 0 drafts (unchanged since Oct 18); listings/stats.json still not shipped. **Holiday Money Plan is OUT of this paste (Nov 18):** the Nov 11 QA lab put it on HOLD (S2: a payday that falls on Dec 25 counts as "before gift day", so Friday-biweekly buyers get gift room on Christmas Day; fix is with the Product factory, hmp_build.py:470). It comes back here the morning QA clears it. The Etsy listing FF-HMP is already live with the same defect; that is flagged to the Chief of staff.
 
 ## Files in Downloads (unzip only the 2 kits marked)
 1. `Calm-Planner-2027-Tablet-Monday.pdf`, `Calm-Planner-2027-Tablet-Sunday.pdf`, `Calm-Planner-2027-Extras.zip` (don't unzip): Products shelf https://claude.ai/artifact/VHxsT31NqrCiNPaKwkNTi4, card "2027 Calm Planner"
@@ -22,7 +22,7 @@
 
 Then open a NEW Claude in Chrome chat, paste everything inside the CHROME PROMPT box, and paste the 2 📋 HANDOFF boxes back into the Learning Lab chat.
 
-**Rules this paste follows:** no payment, payout, tax or bank settings; no new accounts; no fake reviews or scarcity (the launch prices have real end dates, and the Dec 1 reminders are already in each job's HANDOFF); finance products carry "General education only, not financial advice."; nothing aimed at children; every description is the gated text from its original pack, unchanged (copy-lint 0 errors on each, Oct 21–23).
+**Rules this paste follows:** no payment, payout, tax or bank settings; no new accounts; no fake reviews or scarcity (the launch prices ended Mon Nov 30; this copy uses regular prices and removes every "Launch price" line; nothing creates a new sale); finance products carry "General education only, not financial advice."; nothing aimed at children; every description is the gated text from its original pack (copy-lint 0 errors on each, Oct 21–23), with only its "Launch price" line removed on Dec 1.
 
 ## CHROME PROMPT (paste everything between the two lines into a NEW Claude in Chrome chat)
 ──────────────────────────────────────────────────────────────
@@ -37,12 +37,12 @@ RUN RULES FOR THIS WHOLE PROMPT (they win over anything inside a job)
 
 
 ==============================================================
-JOB 1 of 2 · 2027 Calm Planner Tablet on Gumroad (US$12) + Etsy launch-sale check  (RQ-1, approved Fri Oct 16, 8:56 am)
+JOB 1 of 2 · 2027 Calm Planner Tablet on Gumroad (US$16) + raise the live Printable to US$16 + Etsy sales-ended check  (RQ-1, approved Fri Oct 16, 8:56 am)
 ==============================================================
 
 📋 HANDOFF RULE: When you finish (or stop for any reason), print the 📋 HANDOFF box at the end of this prompt, filled in. I paste it back to my Launch desk, so it must be complete and exact.
 
-APPROVAL: I approved this product on Oct 16 (RQ-1, DP-CALM-T), and the Etsy sale values (CALMLAUNCH 25%, RIVERBANKLAUNCH 30%, both to 30 Nov 2026) on Oct 18. You have my approval for every step below, including Publish. Work on full autopilot. Never ask "should I continue?". After each step print "✅ Done: … ⏭ Next: …". If a step fails twice, add it to BY HAND and keep going.
+APPROVAL: I approved this product and the Printable on Oct 16 (RQ-1, DP-CALM-P + DP-CALM-T), at US$12 until 30 Nov 2026, then US$16 (the regular price from Dec 1), and the Etsy sale values (CALMLAUNCH 25%, RIVERBANKLAUNCH 30%, both ending 30 Nov 2026) on Oct 18. You have my approval for every step below, including Publish. Work on full autopilot. Never ask "should I continue?". After each step print "✅ Done: … ⏭ Next: …". If a step fails twice, add it to BY HAND and keep going.
 
 PAUSE ONLY FOR (write "🟡 YOUR TURN: <one short line>", then wait for me to type "done"):
 - a sign-in, 2-step code or CAPTCHA
@@ -51,7 +51,7 @@ PAUSE ONLY FOR (write "🟡 YOUR TURN: <one short line>", then wait for me to ty
 HARD RULES
 - Never open, change or submit payment, payout, billing, bank, tax, identity, password or security settings. Never enter card details. Never buy, upgrade, start a trial or turn on ads.
 - If Gumroad says payouts must be set up before publishing, leave the product as a saved draft and write that in the HANDOFF.
-- Never delete, unpublish or edit any OTHER Gumroad product. Never follow, like, message or comment.
+- Never delete, unpublish or edit any OTHER Gumroad product, except the two Printable edits in PART C (price and one description line). Never follow, like, message or comment.
 - DUPLICATE GUARD: on https://gumroad.com/products, look for a product whose name starts "2027 Calm Planner + Reset Kit (Tablet". Published: create nothing, copy its URL, write "already live", and skip to PART B. Draft or unpublished: open it and finish only what's missing. Also, if https://steadfold.gumroad.com/l/calm-planner-2027-tablet loads, or Gumroad says the URL is taken, treat it as a duplicate and report which product holds it.
 - Paste every value EXACTLY as given. The description is the text between the <<< and >>> lines (not the markers), with its line breaks.
 - If an unzipped folder has a slightly different name, use the folder in Downloads that holds the named file.
@@ -60,7 +60,7 @@ EXACT VALUES
 | Field | Value |
 |---|---|
 | Name | 2027 Calm Planner + Reset Kit (Tablet, Hyperlinked) |
-| Price | 12 (currency: US dollar). "Pay what you want": OFF. Never change the account currency; if prices don't show in USD, add it to BY HAND |
+| Price | 16 (currency: US dollar). "Pay what you want": OFF. Never change the account currency; if prices don't show in USD, add it to BY HAND |
 | URL slug (custom permalink) | calm-planner-2027-tablet |
 | Summary ("You'll get…") | A hyperlinked 2027 planner for PDF note apps: a 16-tab strip, every date linked to its week, three priorities a week, and a no-catch-up Comeback page. Monday + Sunday versions, plus the 2027 Calm Tracker spreadsheet. |
 | Cover 1 | Downloads/Calm-Planner-2027-Tablet-Etsy-01-ONEGLANCE.jpg |
@@ -96,7 +96,6 @@ GOOD TO KNOW
 • Designed by Steadfold with AI assistance: the pages were built in code with Claude, then checked page by page. The Ask AI cards are optional prompts.
 • The listing images show the real pages, rendered from the files (a few have sample handwriting added to show the pages in use).
 • For personal use only. Questions: hello.lockedhour@gmail.com
-• Launch price US$12 until 30 Nov 2026, then US$16.
 >>>
 
 PART A · CREATE THE PRODUCT
@@ -117,38 +116,37 @@ PART A · CREATE THE PRODUCT
    🟡 YOUR TURN: pick Downloads/Calm-Planner-2027-Extras.zip
 7. Save. Then Publish.
 8. Share tab → Discover: set the category and the 5 tags. Save. If Discover is unavailable or asks for payouts or verification, add it to BY HAND; never open payout settings.
-9. Open https://steadfold.gumroad.com/l/calm-planner-2027-tablet in a new tab (if Gumroad changed the URL, report the actual one). Check: name, US$12, the big yellow "2027 Calm Planner" image first (skip this check if ONEGLANCE was missing), description line breaks kept, the last line reads "Launch price US$12 until 30 Nov 2026, then US$16." Don't click into checkout. Fix anything wrong once.
+9. Open https://steadfold.gumroad.com/l/calm-planner-2027-tablet in a new tab (if Gumroad changed the URL, report the actual one). Check: name, US$16, the big yellow "2027 Calm Planner" image first (skip this check if ONEGLANCE was missing), description line breaks kept, the last line reads "• For personal use only. Questions: hello.lockedhour@gmail.com" (no "Launch price" line). If the product was found already live, set its price to 16 and delete any "Launch price" line from its description. Don't click into checkout. Fix anything wrong once.
 
-PART B · ETSY LAUNCH SALES CHECK (~2 min; Marketing only)
-Why: the Calm Planner listings say "Launch sale: 25% off until 30 Nov 2026" and Riverbank says "30% off until 30 Nov 2026". A logged-out check this morning showed full price on all three, so the sales may not be running. A promised sale that isn't running is a false claim.
-1. Go to https://www.etsy.com/your/shops/me/sales-discounts (🟡 YOUR TURN: sign in as SteadfoldHQ, if asked). Check the page shows SteadfoldHQ. If it shows another shop: account menu → Sign out, then 🟡 YOUR TURN: sign in as SteadfoldHQ.
-2. First, list EVERY active or scheduled sale and coupon on this shop (name, % off, end date, listings). If any of them already covers a Calm listing, create nothing for that listing and write it in BY HAND. (An Etsy listing can be in only one sale at a time.)
-3. CALMLAUNCH:
-   - Exists, active, 25%, covers both "2027 Calm Planner Printable…" and "2027 Calm Digital Planner…": change nothing.
-   - Missing (and no other sale covers them): Run a sale → 25% off → only those 2 listings → start today → end 30 Nov 2026 → name CALMLAUNCH.
-   - Covers only one: create a 25% sale for ONLY the missing listing, same end date, named CALMLAUNCHT.
-   - Exists but ended, scheduled, at another % or on other listings: change nothing; add it to BY HAND.
-   - If Etsy rejects a sale name as already used, add 2 to the end (CALMLAUNCH2).
-   - If Etsy caps the length, end it on the latest date Etsy allows and write that exact date.
-4. Account menu → Sign out. 🟡 YOUR TURN: sign in as LittlefoldHQ. Open https://www.etsy.com/your/shops/me/sales-discounts and do steps 2–3 for RIVERBANKLAUNCH: 30% off, only the "Visual Schedule for Kids…" listing, end 30 Nov 2026.
-5. Never end, edit or delete any existing sale or coupon. Never create any other sale, coupon or discount. Never touch Etsy Ads, Offsite Ads, payment or billing pages.
+PART B · ETSY LAUNCH SALES ENDED? (~2 min; look only, change nothing)
+Why: both launch sales were set to end 30 Nov 2026. We only need to know whether they ended, and whether any sale is still running.
+1. Go to https://www.etsy.com/your/shops/me/sales-discounts (🟡 YOUR TURN: sign in as SteadfoldHQ, if asked). Check the page shows SteadfoldHQ.
+2. List EVERY sale and coupon shown (name, % off, status active / scheduled / ended, end date, listings). Create, edit, end or delete NOTHING.
+3. Account menu → Sign out. 🟡 YOUR TURN: sign in as LittlefoldHQ. Open the same page and do step 2.
+4. If CALMLAUNCH or RIVERBANKLAUNCH is still ACTIVE after 30 Nov 2026, don't end it: write it in BY HAND with its end date.
+5. Never touch Etsy Ads, Offsite Ads, payment or billing pages.
+
+PART C · RAISE THE LIVE PRINTABLE TO ITS REGULAR PRICE (~1 min; approved Oct 16 as "US$12 until 30 Nov 2026, then US$16")
+1. On https://gumroad.com/products, open the product named exactly "2027 Calm Planner + Reset Kit (Printable)". If it isn't there, change nothing and write "Printable not found" in BY HAND.
+2. Set the price to 16 (US dollar). Change nothing else about the price: Pay what you want stays as it is.
+3. In its description, delete ONLY the line "• Launch price US$12 until 30 Nov 2026, then US$16." (if present). Change no other text, image, file, URL or setting.
+4. Save. Open https://steadfold.gumroad.com/l/calm-planner-2027-printable and check it shows US$16 and no "Launch price" line.
 
 FINAL: print this box, filled in, and nothing after it:
 
-📋 HANDOFF · Calm Planner Tablet · Gumroad + Etsy sales check · <date and time>
+📋 HANDOFF · Calm Planner Tablet + Printable price · Gumroad + Etsy sales check · <date and time>
 | Product | Platform | Status (Published / Already live / Draft: why) | Live URL | Price shown (currency) | Slug = calm-planner-2027-tablet? | Cover 1 = ONEGLANCE? | Thumbnail? | 3 files attached? | Summary set? | Line breaks kept? | Category + 5 tags? |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 2027 Calm Planner + Reset Kit (Tablet, Hyperlinked) | Gumroad | | | | | | | | | | |
 Files picked (exact names): <covers 1–5, thumbnail, 3 files>
 Duplicate guard: <none / found draft / found live + URL>
-CALMLAUNCH (SteadfoldHQ): was <active / missing / partial / ended> <%, end date, listings> → now <name, %, end date, listings> or "unchanged"
-RIVERBANKLAUNCH (LittlefoldHQ): was <active / missing / partial / ended> <%, end date, listings> → now <name, %, end date, listings> or "unchanged"
-Other sales or coupons found: <SteadfoldHQ: … · LittlefoldHQ: … or "none">
+Printable raised: <yes: US$16 shown, Launch price line removed / no: why>
+Etsy sales (SteadfoldHQ): <each: name, %, status, end date, listings, or "none">
+Etsy sales (LittlefoldHQ): <each: name, %, status, end date, listings, or "none">
 🟡 BY HAND (exact steps): <failures first, or "none">
-Reminder for the agents: Tue Dec 1, raise Calm Planner Printable + Tablet on Gumroad to US$16 and delete the "Launch price" lines; confirm both Etsy sales ended Nov 30.
 
 ==============================================================
-JOB 2 of 2 · Money Planner Bundle (US$19) + Money Steps Planner (US$14) on Gumroad  (RQ-35, approved Fri Oct 16, 9:48 am)
+JOB 2 of 2 · Money Planner Bundle (US$24) + Money Steps Planner (US$17) on Gumroad  (RQ-35, approved Fri Oct 16, 9:48 am)
 ==============================================================
 
 📋 HANDOFF RULE: When you finish, or stop for any reason, print the 📋 HANDOFF box at the end of this prompt, filled in. I paste it back to my Launch desk, so it must be complete and exact.
@@ -177,7 +175,7 @@ EXACT VALUES
 | Field | PART A · Bundle | PART B · Planner alone |
 |---|---|---|
 | Name | Money Planner Bundle: Sinking Funds, Emergency Fund, 50/30/20 Budget (Excel, Google Sheets) | Money Steps Planner: Sinking Funds, Emergency Fund Tracker (Excel, Google Sheets) |
-| Price (USD) | 19 | 14 |
+| Price (USD) | 24 | 17 |
 | URL slug (custom permalink) | money-planner-bundle | money-steps-planner |
 | Summary ("You'll get…") | Two spreadsheets: one splits this month's savings across your sinking funds and emergency fund, one shows which payday pays which bill. Excel + Google Sheets, any currency. | Splits this month's savings across up to 20 sinking funds and your emergency fund, and tells you when one comes up short. Excel + Google Sheets, any currency. |
 | Cover 1 | Downloads/Money-Planner-Gumroad-Kit/Money-Planner-Bundle-gumroad-cover-1280x720.png | Downloads/Money-Planner-Gumroad-Kit/Money-Steps-Planner-gumroad-cover-1280x720.png |
@@ -222,7 +220,6 @@ Good to know:
 • Money Steps Planner 1.0 was tested with 1,088 automated checks before release
 • Digital download, nothing ships
 • Best set up on a computer; ticking days and adding wishes works in the phone apps
-• Launch price US$19 until Mon Nov 30, then US$24
 
 A planning tool for general education. It doesn't move money.
 
@@ -259,7 +256,6 @@ Good to know:
 • Digital download, nothing ships
 • Best set up on a computer; ticking days and adding wishes works in the phone apps
 • Want a payday plan too? The Money Planner Bundle adds the Paycheque Plan: https://steadfold.gumroad.com/l/money-planner-bundle
-• Launch price US$14 until Mon Nov 30, then US$17
 
 A planning tool for general education. It doesn't move money.
 
@@ -289,10 +285,10 @@ STEPS (do PART A fully, then PART B, the same way)
 7. Save. Then Publish.
 8. Share tab → Discover: set the category and the 5 tags. Save. If Discover is unavailable or asks for payouts or verification, add it to BY HAND and never open payout settings.
 9. Open the public page in a new tab: https://steadfold.gumroad.com/l/money-planner-bundle for A, https://steadfold.gumroad.com/l/money-steps-planner for B. If Gumroad changed the URL, report the actual one. Check all of these, and fix anything wrong once:
-   - the name and the price (US$19 for A, US$14 for B);
+   - the name and the price (US$24 for A, US$17 for B);
    - the navy "Money Planner Bundle" image (A) or "Money Steps Planner" image (B) shows first;
    - the description's line breaks are kept;
-   - the price line reads "Launch price US$19 until Mon Nov 30, then US$24" (A) or "Launch price US$14 until Mon Nov 30, then US$17" (B).
+   - there is NO "Launch price" line in either description (if an already-live copy has one, delete just that line and set the price above).
    - In B, the bundle link line ends with A's live URL, and clicking it opens A's page.
    - Don't click into checkout.
 
@@ -307,5 +303,4 @@ Files picked (exact names): <A: covers 1–5, thumbnail, zip · B: covers 1–5,
 Duplicate guard: <A: none / draft / live + URL · B: none / draft / live + URL>
 Old or stale items found and fixed: <…or "none">
 🟡 BY HAND (exact steps): <failures first, or "none">
-Reminder for the agents: Tue Dec 1, raise Money Planner Bundle to US$24 and Money Steps Planner to US$17 on Gumroad, and delete the "• Launch price …" line from both descriptions.
 ──────────────────────────────────────────────────────────────
