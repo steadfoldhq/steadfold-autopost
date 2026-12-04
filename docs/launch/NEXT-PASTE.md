@@ -1,6 +1,6 @@
 # NEXT PASTE: one Chrome run for every approved Gumroad listing that isn't live yet
 
-**Rebuilt by the Launch desk every morning. This copy: Thu Dec 3 2026, 6:13 am ET (unchanged since Tue Dec 1, REGULAR PRICES: the launch prices ended Mon Nov 30. Still no new approval in your words, no HANDOFF pasted back, no title found live by WebSearch; Holiday Money Plan still out on QA HOLD; Day 43 waiting).** Paste only this copy: any copy dated Nov 30 or earlier carries the expired launch prices. This is the only Launch item in your to-do. It replaces the Oct 21, Oct 22 and Oct 23 packs and the `chrome-2026-10-23-gumroad-catchup-3-jobs.txt` file (the Oct 23 file still contains the held Holiday Money Plan job).
+**Rebuilt by the Launch desk every morning. This copy: Fri Dec 4 2026, 6:13 am ET (unchanged since Tue Dec 1, REGULAR PRICES: the launch prices ended Mon Nov 30. Still no new approval in your words, no HANDOFF pasted back, no title found live by WebSearch; Holiday Money Plan still out on QA HOLD; Day 44 waiting).** Paste only this copy: any copy dated Nov 30 or earlier carries the expired launch prices. This is the only Launch item in your to-do. It replaces the Oct 21, Oct 22 and Oct 23 packs and the `chrome-2026-10-23-gumroad-catchup-3-jobs.txt` file (the Oct 23 file still contains the held Holiday Money Plan job).
 
 **~12 min, mostly file picks. 2 jobs, 3 new Gumroad products plus a price raise on the live Printable, oldest approval first:**
 
