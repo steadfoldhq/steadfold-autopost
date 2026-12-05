@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-05T13:12:49+00:00",
+ "collected_at": "2026-12-05T22:41:33+00:00",
  "accounts": {
   "fullyfunded": {
    "account": "fullyfunded",
@@ -776,7 +776,7 @@
   "lockedhour": {
    "account": "lockedhour",
    "username": "lockedhourhq",
-   "followers_count": 6,
+   "followers_count": 5,
    "follows_count": 5,
    "media_count": 64,
    "posts": [
@@ -1542,7 +1542,7 @@
     }
    ],
    "account_day": {
-    "profile_views": 0
+    "profile_views": 1
    }
   },
   "hourback": {
