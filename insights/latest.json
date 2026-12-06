@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-06T13:16:09+00:00",
+ "collected_at": "2026-12-06T22:45:56+00:00",
  "accounts": {
   "fullyfunded": {
    "account": "fullyfunded",
    "username": "fullyfundedhq",
-   "followers_count": 8,
+   "followers_count": 9,
    "follows_count": 5,
    "media_count": 63,
    "posts": [
@@ -1542,7 +1542,7 @@
     }
    ],
    "account_day": {
-    "profile_views": 1
+    "profile_views": 2
    }
   },
   "hourback": {
