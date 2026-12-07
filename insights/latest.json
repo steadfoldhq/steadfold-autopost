@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-06T22:45:56+00:00",
+ "collected_at": "2026-12-07T15:02:55+00:00",
  "accounts": {
   "fullyfunded": {
    "account": "fullyfunded",
    "username": "fullyfundedhq",
-   "followers_count": 9,
+   "followers_count": 10,
    "follows_count": 5,
    "media_count": 63,
    "posts": [
@@ -132,7 +132,7 @@
      "comments_count": 1,
      "insights": {
       "views": 45,
-      "reach": 36,
+      "reach": 37,
       "saved": 0,
       "shares": 0,
       "total_interactions": 2,
@@ -150,13 +150,13 @@
      "likes": 0,
      "comments_count": 1,
      "insights": {
-      "views": 9,
-      "reach": 7,
+      "views": 12,
+      "reach": 8,
       "saved": 0,
       "shares": 0,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 2138,
-      "ig_reels_video_view_total_time": 14968
+      "ig_reels_avg_watch_time": 2441,
+      "ig_reels_video_view_total_time": 19535
      },
      "comments": []
     },
@@ -770,7 +770,7 @@
     }
    ],
    "account_day": {
-    "profile_views": 0
+    "profile_views": 1
    }
   },
   "lockedhour": {
@@ -1542,7 +1542,7 @@
     }
    ],
    "account_day": {
-    "profile_views": 2
+    "profile_views": 1
    }
   },
   "hourback": {
