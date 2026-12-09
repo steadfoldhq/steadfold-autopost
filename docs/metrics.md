@@ -1,5 +1,83 @@
 # Metrics (Performance desk, repo copy while the Learning Lab project is full)
 
+## TEST-BATCH TABLE (Wed Dec 9, 2026, Performance desk)
+Data: insights/latest.json, collected **Dec 8 23:29 UTC (6:29 pm ET)**. One new read since the Dec 8 report's data (Dec 8 05:00 UTC). Both Insights runs on Dec 8 succeeded.
+- **⚠ Littlefold token still broken, day 28** (HTTP 400, code 190, session invalidated; **55 failed reads in a row** since Nov 12). LF stays frozen at the Nov 11 21:38 read.
+- **⚠ The publisher still runs rarely.** Autopost started **2 times on Dec 8** (UTC: 06:15 and 18:54), then once at Dec 9 03:59. The gaps were 12 h 39 min and 9 h 05 min. Every run that started succeeded. Insights: 2 runs on Dec 8, against 4 scheduled.
+- **POSTING PAUSE, day 34 (CLAUDE.md block still present).** schedule/posts.json: 454 entries, all published, **0 future**; 32 held. **incoming/muse/: 0 packages.**
+- **No post in the last 72 h** (newest: Nov 6 00:48 UTC). Nothing to table.
+- **Tail on old posts vs the Dec 8 05:00 read: small but broad.**
+  - FF: +10 reach and +13 views, spread +1 each across 10 old posts. The pattern looks like one or two people scrolling the grid; the source isn't in the data.
+  - HB: +9 reach and +11 views across 9 posts, plus **1 new comment** on "Flight at 6 am and you haven't packed?" (3 → 4). The comment text isn't returned (no data).
+  - LH: flat. No new saves, sends or likes on any page.
+- Followers: FF 10, LH 5, HB 7 (no change). Profile views (day): FF 1, LH 1, HB 1.
+
+**EXPANDED: 0.** Nothing new to learn until the first Muse post.
+- **TikTok:** manual.
+- **YouTube Shorts:** no data yet. vidIQ was checked this run: 0 YouTube channels are authorized on the connected vidIQ account.
+
+**3 orders** (unchanged; the pre-registered tests stay intact)
+1. **REPEAT** on the first Muse packages: one picture plus one number or time in frame 0, and no more than 2 text blocks.
+2. **KILL:** instruction-only, empty-box and full-text frames, and caption-only send lines (0 sends on the last 18 Reels).
+3. **TEST:** an on-screen "Send this to [named person]" in the last 2 s of the first LF, LH and HB Muse Reels. **Grade (29 h):** at least 1 send per 100 reach on 2 of the 3.
+
+## Today's orders (Wed Dec 9, 2026, Performance desk)
+Data: Dec 8 23:29 UTC read. **29 followers** (22 read, plus LF's 7 from its last read). **Pause day 34; 0 Muse packages.** Orders carried over:
+1. **Dharma: RE-AUTH Littlefold (open, day 28).** README step 9: put a new token into the `IG_TOKEN_LITTLEFOLD` secret → Actions → Refresh tokens → Run workflow with "Only check". LF is 53% of all post reach (6,063 of 11,432).
+2. **Automation architect: FIX the publisher's timing before the pause lifts (open, day 3).** Autopost ran 2 times on Dec 8. **Grade:** at least 20 Autopost runs in a day.
+3. **Social studio (Muse intake, 9:17 am):**
+   - Pass = one picture plus one number or time, no more than 2 text blocks, 11–15 s, and a music licence in rights.music or "silent by design".
+   - No LF package until the LF token check passes.
+   - The first Reels go to LH and HB, at most 1 per page per day, until 3 are graded at 29 h from the actual publish time.
+   - **Grade:** at least 40% hold on 100 or more reach. Baselines: LF 144, LH 107.5, HB 99, FF 7.
+4. **All desks: restart-dip test, baselines unchanged** (LF 142, LH 106.5, HB 101). A dip means under half the baseline at 29 h on 2 or more pages. If a post publishes more than 2 h late, note it beside the result.
+5. **Short-form studio / Muse:** add the on-screen send line in the last 2 s of the first LF, LH and HB Muse Reels. Change nothing else.
+6. **Social studio (Fully Funded): HOLD** (median reach 9.5 over its last 40 posts). Grid-browsing tails don't change this.
+
+**Grading the Dec 8 orders:**
+- 1 LF re-auth: **not done** (the Dec 8 23:29 read failed for LF).
+- 2 Publisher timing: **not done** (2 runs on Dec 8; the target is 20 or more).
+- 3–5: nothing to grade (0 packages, 0 posts).
+- 6 FF hold: done.
+
+---
+
+## Daily report: Wed Dec 9, 2026
+
+### Scoreboard (insights read Dec 8 23:29 UTC)
+Changes are measured against two earlier reads:
+- since the last report: the Dec 8 05:00 UTC read;
+- over 7 days: the Dec 2 10:44 UTC read.
+
+Posts and Reels in the last 7 days: **0 on every page** (paused).
+
+| Page | Followers (since last report / 7d) | Post reach, 40 posts (change) | Median reach | Best (saves+sends)/reach (Reels, ≥20 reach) | Worst | Best by views |
+|---|---|---|---|---|---|---|
+| Fully Funded | 10 (+0 / +2) | 835 (+10) | 9.5 | Reel "Your TFSA, after you die?" 9/20 | Reel "Save $100 for your baby" 0/42 | Reel "Not married? No will?" 143 |
+| Locked Hour | 5 (+0 / −1) | 3,357 (+0) | 38 | Reel "Missed a day? Don't start over" 9/32 | Reel "Turn your phone grey tonight" 0/137 | Reel "Shower 90 minutes before bed" 1,304 |
+| Hourback | 7 (+0 / +0) | 1,177 (+9) | 9 | Reel "Spam texts and calls: the shut-off sheet 🇨🇦" 15/22 | Reel "Best friend's wedding" 0/124 | Reel "Best friend's wedding" 152 |
+| Littlefold | no data (7 at Nov 11) | no data (6,063 at Nov 11) | no data | no data (token) | no data | no data |
+
+**Total: 29 followers (+1 this week: FF +2, LH −1; LF counted at its Nov 11 number).** Best post yesterday: none (0 posts, paused).
+
+### Patterns / Comments
+- No new posts, so the Nov 8 patterns stand (medium confidence).
+- Comments: HB's comment count rose by 1 on the packing Reel. The API returned no comment text, so: no data.
+
+### Health
+- Publishing: 454/454 published; 0 failed, 0 errors.
+- Next 48 h: no posts on any page. This is Dharma's pause, not a fault.
+- Tokens: FF, LH and HB are fine. **LF is broken** (day 28, 55 failed reads).
+- Workflows: all Autopost, Insights and Publish ledger runs since Dec 8 succeeded, but they **start far less often than scheduled** (order 2).
+
+### Media kit
+Updated claude/media-kit.md in the project:
+- FF post reach 825 → 835; HB 1,168 → 1,177.
+- Median Reel views: FF 18 → 19, HB 26.5 → 27.
+- HB top-3 views and reach.
+- The date.
+
+
 ## TEST-BATCH TABLE (Tue Dec 8, 2026, Performance desk)
 Data: insights/latest.json, collected **Dec 8 05:00 UTC (12:00 am ET)**. Two reads since the Dec 7 report's data (Dec 7 15:02 and Dec 8 05:00 UTC); both Insights runs succeeded.
 - **⚠ Littlefold token still broken, day 27** (HTTP 400, code 190, session invalidated; **54 failed reads in a row** since Nov 12). Last night's Refresh tokens run (Dec 7 23:01 UTC) failed on LF only, the 4th Monday in a row. FF, LH and HB renewed for ~59–60 days. LF stays frozen at the Nov 11 21:38 read.
