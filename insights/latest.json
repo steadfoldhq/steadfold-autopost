@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-12T05:46:29+00:00",
+ "collected_at": "2026-12-13T04:18:17+00:00",
  "accounts": {
   "fullyfunded": {
    "account": "fullyfunded",
@@ -770,7 +770,7 @@
     }
    ],
    "account_day": {
-    "profile_views": 0
+    "profile_views": 1
    }
   },
   "lockedhour": {
@@ -1542,7 +1542,7 @@
     }
    ],
    "account_day": {
-    "profile_views": 0
+    "profile_views": 1
    }
   },
   "hourback": {
@@ -2314,7 +2314,7 @@
     }
    ],
    "account_day": {
-    "profile_views": 0
+    "profile_views": 1
    }
   },
   "littlefold": {
