@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-13T04:18:17+00:00",
+ "collected_at": "2026-12-14T03:43:25+00:00",
  "accounts": {
   "fullyfunded": {
    "account": "fullyfunded",
@@ -960,13 +960,13 @@
      "likes": 0,
      "comments_count": 1,
      "insights": {
-      "views": 66,
+      "views": 67,
       "reach": 58,
       "saved": 1,
       "shares": 0,
-      "total_interactions": 3,
-      "ig_reels_avg_watch_time": 4876,
-      "ig_reels_video_view_total_time": 287724
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 4939,
+      "ig_reels_video_view_total_time": 296378
      },
      "comments": []
     },
