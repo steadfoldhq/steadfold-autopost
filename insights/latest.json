@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T17:12:41+00:00",
+ "collected_at": "2026-12-20T23:23:01+00:00",
  "accounts": {
   "fullyfunded": {
    "account": "fullyfunded",
@@ -776,7 +776,7 @@
   "lockedhour": {
    "account": "lockedhour",
    "username": "lockedhourhq",
-   "followers_count": 5,
+   "followers_count": 6,
    "follows_count": 5,
    "media_count": 64,
    "posts": [
