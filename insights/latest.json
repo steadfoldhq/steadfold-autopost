@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T23:23:01+00:00",
+ "collected_at": "2026-12-21T11:44:16+00:00",
  "accounts": {
   "fullyfunded": {
    "account": "fullyfunded",
@@ -549,13 +549,13 @@
      "likes": 1,
      "comments_count": 1,
      "insights": {
-      "views": 5,
-      "reach": 5,
+      "views": 6,
+      "reach": 6,
       "saved": 1,
       "shares": 3,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 4129,
-      "ig_reels_video_view_total_time": 20648
+      "ig_reels_avg_watch_time": 3542,
+      "ig_reels_video_view_total_time": 21252
      },
      "comments": []
     },
@@ -2314,7 +2314,7 @@
     }
    ],
    "account_day": {
-    "profile_views": 1
+    "profile_views": 0
    }
   },
   "littlefold": {
